@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>KK Spirit Vale — Compre KK com segurança e entrega rápida</title>
+<meta name="description" content="Venda de KK para Spirit Vale. Entrega rápida, atendimento direto no WhatsApp e preço justo." />
+<style>
+  :root {
+    --navy: #0a1f44;
+    --navy-deep: #061530;
+    --blue: #1f6feb;
+    --blue-bright: #3d8bff;
+    --gold: #f5c518;
+    --gold-soft: #ffd75e;
+    --ink: #0b1220;
+    --muted: #5b6b86;
+    --bg: #f5f7fb;
+    --card: #ffffff;
+    --line: #e6ebf3;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background: var(--bg);
+    color: var(--ink);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .wrap {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* ---------- Header ---------- */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: rgba(245, 247, 251, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--line);
+  }
+  .nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    color: var(--navy);
+    font-size: 1.05rem;
+  }
+  .brand .coin {
+    width: 26px; height: 26px;
+    border-radius: 50%;
+    background: linear-gradient(145deg, var(--gold-soft), var(--gold));
+    box-shadow: inset 0 0 0 2px rgba(255,255,255,0.5), 0 2px 8px rgba(245,197,24,0.4);
+    display: grid; place-items: center;
+    font-size: 0.8rem; font-weight: 900; color: var(--navy);
+  }
+  .nav-cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--navy);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+    padding: 10px 18px;
+    border-radius: 999px;
+    transition: transform .15s ease, background .15s ease;
+  }
+  .nav-cta:hover { background: var(--blue); transform: translateY(-1px); }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative;
+    overflow: hidden;
+    background:
+      radial-gradient(1200px 500px at 80% -10%, rgba(61,139,255,0.25), transparent 60%),
+      linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%);
+    color: #eaf1ff;
+    padding: 92px 0 100px;
+  }
+  .hero::before,
+  .hero::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    background: linear-gradient(145deg, var(--gold-soft), var(--gold));
+    opacity: 0.15;
+    filter: blur(2px);
+  }
+  .hero::before { width: 220px; height: 220px; top: -60px; right: -40px; }
+  .hero::after  { width: 140px; height: 140px; bottom: -50px; left: -30px; opacity: 0.12; }
+
+  .tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+    background: rgba(245,197,24,0.12);
+    border: 1px solid rgba(245,197,24,0.3);
+    padding: 6px 14px;
+    border-radius: 999px;
+  }
+  .hero h1 {
+    margin: 22px 0 16px;
+    font-size: clamp(2.1rem, 5.2vw, 3.4rem);
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    font-weight: 800;
+    max-width: 16ch;
+  }
+  .hero h1 .accent { color: var(--blue-bright); }
+  .hero p.lead {
+    font-size: clamp(1rem, 2.2vw, 1.2rem);
+    color: #b9c9e6;
+    max-width: 52ch;
+    margin-bottom: 36px;
+  }
+
+  .cta-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+  }
+  .btn-whats {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: linear-gradient(145deg, var(--gold-soft), var(--gold));
+    color: var(--navy-deep);
+    text-decoration: none;
+    font-weight: 800;
+    font-size: 1.1rem;
+    letter-spacing: -0.01em;
+    padding: 18px 32px;
+    border-radius: 999px;
+    box-shadow: 0 12px 30px rgba(245,197,24,0.35);
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .btn-whats:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 18px 40px rgba(245,197,24,0.45);
+  }
+  .btn-whats svg { width: 24px; height: 24px; flex-shrink: 0; }
+  .cta-note { font-size: 0.9rem; color: #9fb2d4; }
+
+  /* ---------- Stats ---------- */
+  .stats {
+    margin-top: -52px;
+    position: relative;
+    z-index: 5;
+  }
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 28px 24px;
+    box-shadow: 0 16px 40px rgba(10,31,68,0.08);
+  }
+  .stat { text-align: center; }
+  .stat b {
+    display: block;
+    font-size: 1.7rem;
+    font-weight: 800;
+    color: var(--navy);
+    letter-spacing: -0.02em;
+  }
+  .stat span { font-size: 0.85rem; color: var(--muted); }
+
+  /* ---------- Sections ---------- */
+  section.block { padding: 76px 0; }
+  .kicker {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--blue);
+    margin-bottom: 10px;
+  }
+  h2 {
+    font-size: clamp(1.6rem, 3.6vw, 2.2rem);
+    letter-spacing: -0.02em;
+    color: var(--navy);
+    margin-bottom: 12px;
+    font-weight: 800;
+  }
+  .sub { color: var(--muted); max-width: 54ch; margin-bottom: 40px; }
+
+  .steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .step {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 26px;
+  }
+  .step .num {
+    width: 36px; height: 36px;
+    border-radius: 10px;
+    background: var(--navy);
+    color: #fff;
+    font-weight: 800;
+    display: grid; place-items: center;
+    margin-bottom: 14px;
+  }
+  .step h3 { font-size: 1.05rem; color: var(--navy); margin-bottom: 6px; }
+  .step p { font-size: 0.92rem; color: var(--muted); }
+
+  /* ---------- Pricing ---------- */
+  .price-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .price {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 28px 24px;
+    text-align: center;
+    position: relative;
+  }
+  .price.featured {
+    border-color: var(--blue);
+    box-shadow: 0 12px 34px rgba(31,111,235,0.16);
+  }
+  .price.featured .badge {
+    position: absolute;
+    top: -12px; left: 50%; transform: translateX(-50%);
+    background: var(--blue);
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+  .price .amount {
+    font-size: 1.5rem;
+    font-weight: 800;
+    color: var(--navy);
+    margin: 6px 0 2px;
+  }
+  .price .amount small { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+  .price .from { font-size: 0.85rem; color: var(--muted); margin-bottom: 16px; }
+  .price a {
+    display: block;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.92rem;
+    padding: 12px;
+    border-radius: 10px;
+    background: var(--bg);
+    color: var(--navy);
+    border: 1px solid var(--line);
+    transition: background .15s ease, color .15s ease;
+  }
+  .price a:hover { background: var(--navy); color: #fff; }
+  .price.featured a { background: var(--blue); color: #fff; border-color: var(--blue); }
+  .price.featured a:hover { background: var(--navy); border-color: var(--navy); }
+
+  /* ---------- Trust ---------- */
+  .trust {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .trust li {
+    list-style: none;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px 18px;
+    font-size: 0.95rem;
+    color: var(--ink);
+    display: flex;
+    gap: 10px;
+  }
+  .trust li::before { content: "✔"; color: var(--blue); font-weight: 800; }
+
+  /* ---------- FAQ ---------- */
+  details {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 4px 20px;
+    margin-bottom: 12px;
+  }
+  summary {
+    cursor: pointer;
+    font-weight: 700;
+    color: var(--navy);
+    padding: 16px 0;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  summary::-webkit-details-marker { display: none; }
+  summary::after { content: "+"; font-size: 1.3rem; color: var(--blue); }
+  details[open] summary::after { content: "–"; }
+  details p { padding: 0 0 18px; color: var(--muted); font-size: 0.95rem; }
+
+  /* ---------- Final CTA ---------- */
+  .final {
+    background:
+      radial-gradient(800px 400px at 20% 120%, rgba(61,139,255,0.3), transparent 60%),
+      linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%);
+    color: #fff;
+    border-radius: 24px;
+    padding: 56px 40px;
+    text-align: center;
+    margin: 20px 0 80px;
+  }
+  .final h2 { color: #fff; }
+  .final p { color: #b9c9e6; max-width: 46ch; margin: 0 auto 30px; }
+  .final .btn-whats { font-size: 1.15rem; }
+
+  /* ---------- Footer ---------- */
+  footer {
+    border-top: 1px solid var(--line);
+    padding: 28px 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+    text-align: center;
+  }
+
+  /* ---------- Floating WhatsApp ---------- */
+  .float {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 60;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #25D366;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    padding: 14px 20px;
+    border-radius: 999px;
+    box-shadow: 0 10px 30px rgba(37,211,102,0.45);
+    transition: transform .15s ease;
+  }
+  .float:hover { transform: translateY(-2px); }
+  .float svg { width: 22px; height: 22px; }
+  .float .lbl { font-size: 0.95rem; }
+
+  @media (max-width: 760px) {
+    .stats-grid, .steps, .price-grid, .trust { grid-template-columns: 1fr; }
+    .stats { margin-top: -36px; }
+    .final { padding: 44px 24px; }
+    .float .lbl { display: none; }
+  }
+</style>
+</head>
+<body>
+
+<!--
+  ============================================================
+  CONFIGURE AQUI: troque o número e a mensagem do WhatsApp.
+  Formato do número: 55 + DDD + número (só dígitos).
+  Ex.: https://wa.me/5567981574000?text=Quero%20comprar%20KK
+  Substitua TODOS os links "https://wa.me/5567981574000..."
+  ============================================================
+-->
+
+<header>
+  <div class="wrap nav">
+    <div class="brand"><span class="coin">KK</span> KK Spirit Vale</div>
+    <a class="nav-cta" href="https://wa.me/5567981574000?text=Ol%C3%A1!%20Quero%20comprar%20KK%20no%20Spirit%20Vale.">
+      Chamar no WhatsApp
+    </a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="tag">💰 Entrega rápida &nbsp;•&nbsp; Preço justo</span>
+    <h1>Compre <span class="accent">KK</span> para o Spirit Vale sem complicação</h1>
+    <p class="lead">Atendimento direto, entrega em minutos e o melhor câmbio do jogo. Fale agora com a gente e receba seu KK com total segurança.</p>
+    <div class="cta-row">
+      <a class="btn-whats" href="https://wa.me/5567981574000?text=Ol%C3%A1!%20Quero%20comprar%20KK%20no%20Spirit%20Vale.">
+        <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.2-.4c-1-1.6-1.5-3.4-1.5-5.3 0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10.1-10 10.1zm5.5-7.6c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.6s-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 2 .8 2.7.9 3.7.8.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+        Comprar KK no WhatsApp
+      </a>
+      <span class="cta-note">Resposta em poucos minutos • Seg a Dom</span>
+    </div>
+  </div>
+</section>
+
+<div class="wrap stats">
+  <div class="stats-grid">
+    <div class="stat"><b>+30</b><span>entregas realizadas</span></div>
+    <div class="stat"><b>~5 min</b><span>tempo médio de entrega</span></div>
+    <div class="stat"><b>100%</b><span>pagamento seguro</span></div>
+  </div>
+</div>
+
+<section class="block" id="como-funciona">
+  <div class="wrap">
+    <p class="kicker">Como funciona</p>
+    <h2>Três passos para receber seu KK</h2>
+    <p class="sub">Sem cadastro, sem burocracia. Você fala com a gente e recebe direto no jogo.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="num">1</div>
+        <h3>Chame no WhatsApp</h3>
+        <p>Toque no botão e diga a quantidade de KK que você quer.</p>
+      </div>
+      <div class="step">
+        <div class="num">2</div>
+        <h3>Pague com Pix</h3>
+        <p>Você recebe o valor e o Pix na hora. Confirmação imediata.</p>
+      </div>
+      <div class="step">
+        <div class="num">3</div>
+        <h3>Receba no Spirit Vale</h3>
+        <p>Combinamos o ponto de entrega e o KK cai na sua conta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="precos" style="padding-top:0;">
+  <div class="wrap">
+    <p class="kicker">Pacotes</p>
+    <h2>Escolha e fale com a gente</h2>
+    <p class="sub">Valores de referência. O câmbio do dia é confirmado no WhatsApp antes de qualquer pagamento.</p>
+    <div class="price-grid">
+      <div class="price">
+        <div class="from">Pacote inicial</div>
+        <div class="amount">10kk <small>/ pacote</small></div>
+        <div class="from">ideal para começar</div>
+        <a href="https://wa.me/5567981574000?text=Quero%20o%20pacote%20de%2010kk%20no%20Spirit%20Vale.">Quero este</a>
+      </div>
+      <div class="price featured">
+        <span class="badge">Mais vendido</span>
+        <div class="from">Pacote padrão</div>
+        <div class="amount">50kk <small>/ pacote</small></div>
+        <div class="from">melhor custo-benefício</div>
+        <a href="https://wa.me/5567981574000?text=Quero%20o%20pacote%20de%2050kk%20no%20Spirit%20Vale.">Quero este</a>
+      </div>
+      <div class="price">
+        <div class="from">Pacote avançado</div>
+        <div class="amount">100kk <small>/ pacote</small></div>
+        <div class="from">para evoluir rápido</div>
+        <a href="https://wa.me/5567981574000?text=Quero%20o%20pacote%20de%20100kk%20no%20Spirit%20Vale.">Quero este</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="seguranca" style="padding-top:0;">
+  <div class="wrap">
+    <p class="kicker">Segurança</p>
+    <h2>Por que comprar com a gente</h2>
+    <ul class="trust">
+      <li>Atendimento humano e direto pelo WhatsApp</li>
+      <li>Pagamento via Pix com confirmação na hora</li>
+      <li>Entrega combinada e acompanhada até o fim</li>
+      <li>Histórico de milhares de entregas concluídas</li>
+      <li>Preço fechado antes do pagamento, sem surpresa</li>
+      <li>Suporte todos os dias, inclusive fim de semana</li>
+    </ul>
+  </div>
+</section>
+
+<section class="block" id="faq" style="padding-top:0;">
+  <div class="wrap">
+    <p class="kicker">Dúvidas</p>
+    <h2>Perguntas frequentes</h2>
+    <div style="margin-top:24px;">
+      <details>
+        <summary>É seguro? Posso tomar ban?</summary>
+        <p>Fazemos a entrega da forma mais discreta possível, combinada com você. Trabalhamos com isso há bastante tempo e o risco é mínimo quando as instruções são seguidas.</p>
+      </details>
+      <details>
+        <summary>Quanto tempo demora a entrega?</summary>
+        <p>Em média 5 minutos após a confirmação do pagamento, dependendo do horário e da fila de pedidos.</p>
+      </details>
+      <details>
+        <summary>Quais formas de pagamento?</summary>
+        <p>Pix, com confirmação imediata. Outras formas podem ser combinadas no WhatsApp.</p>
+      </details>
+      <details>
+        <summary>Como recebo o KK dentro do jogo?</summary>
+        <p>Combinamos um ponto de encontro no Spirit Vale ou usamos o método de troca que for mais seguro no momento. Tudo explicado no atendimento.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <div class="final">
+    <h2>Pronto para comprar seu KK?</h2>
+    <p>Chame agora no WhatsApp, confirme o valor do dia e receba em minutos.</p>
+    <a class="btn-whats" href="https://wa.me/5567981574000?text=Ol%C3%A1!%20Quero%20comprar%20KK%20no%20Spirit%20Vale.">
+      <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.2-.4c-1-1.6-1.5-3.4-1.5-5.3 0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10.1-10 10.1zm5.5-7.6c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.6s-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 2 .8 2.7.9 3.7.8.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+      Falar no WhatsApp agora
+    </a>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">KK Spirit Vale • Venda de KK para o jogo Spirit Vale • Não somos afiliados aos desenvolvedores do jogo.</div>
+</footer>
+
+<a class="float" href="https://wa.me/5567981574000?text=Ol%C3%A1!%20Quero%20comprar%20KK%20no%20Spirit%20Vale." aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.1.6 4.1 1.6 5.9L4 29l8.3-1.6c1.7.9 3.7 1.4 5.7 1.4 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-4.9 1 1-4.8-.2-.4c-1-1.6-1.5-3.4-1.5-5.3 0-5.5 4.5-10 10-10s10 4.5 10 10-4.5 10.1-10 10.1zm5.5-7.6c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2s-.8 1-.9 1.2c-.2.2-.3.2-.6.1-1.8-.9-3-1.6-4.2-3.6-.3-.5.3-.5.8-1.6.1-.2 0-.4 0-.6s-.7-1.7-1-2.3c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.2.2 2.1 3.3 5.2 4.6 2 .8 2.7.9 3.7.8.6-.1 1.8-.7 2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+  <span class="lbl">WhatsApp</span>
+</a>
+
+</body>
+</html>
